@@ -1,0 +1,43 @@
+{
+  "dashboard": "ダッシュボード",
+  "products": "商品",
+  "stock": "在庫管理",
+  "purchase": "仕入れ",
+  "invoices": "請求書",
+  "employees": "従業員リスト",
+  "employeeAttendance": "従業員出勤",
+  "roles": "役割管理",
+  "reports": "レポート",
+  "sales": "売上",
+  "profit": "利益",
+  "logout": "ログアウト",
+
+  "paymentSummary": "支払い概要",
+  "totalSalesToday": "本日の総売上",
+  "salesOverview": "売上概要",
+  "trackSales": "売上パフォーマンスを追跡",
+  "topCategories": "トップカテゴリー",
+  "salesByCategory": "カテゴリー別売上",
+  "recentInvoices": "最近の請求書",
+  "latestTransactions": "最新の取引",
+  "viewAll": "すべてを見る",
+
+  "daily": "毎日",
+  "weekly": "毎週",
+  "monthly": "毎月",
+
+  "electronics": "電子機器",
+  "clothing": "衣類",
+  "groceries": "食料品",
+  "others": "その他",
+
+  "productList": "商品一覧",
+  "addProduct": "商品追加",
+  "filters": "フィルター",
+  "columnManager": "列管理",
+  "exportCsv": "CSVとしてエクスポート",
+  "exportExcel": "Excelとしてエクスポート",
+  "edit": "編集",
+  "delete": "削除",
+  "confirmDeleteProduct": "この商品を削除しますか？"
+}

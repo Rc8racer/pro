@@ -1,0 +1,43 @@
+{
+  "dashboard": "டாஷ்போர்ட்",
+  "products": "பொருட்கள்",
+  "stock": "ஸ்டாக் மேலாண்மை",
+  "purchase": "கொள்முதல்",
+  "invoices": "விலைப்பட்டியல்",
+  "employees": "ஊழியர் பட்டியல்",
+  "employeeAttendance": "ஊழியர் வருகை",
+  "roles": "பங்கு மேலாண்மை",
+  "reports": "அறிக்கைகள்",
+  "sales": "விற்பனை",
+  "profit": "லாபம்",
+  "logout": "வெளியேறு",
+
+  "paymentSummary": "கட்டணம் சுருக்கம்",
+  "totalSalesToday": "இன்றைய மொத்த விற்பனை",
+  "salesOverview": "விற்பனை சுருக்கம்",
+  "trackSales": "உங்களின் விற்பனையை கண்காணிக்கவும்",
+  "topCategories": "மேற்படி வகைகள்",
+  "salesByCategory": "வகைப்படி விற்பனை",
+  "recentInvoices": "சமீபத்திய விலைப்பட்டியல்",
+  "latestTransactions": "சமீபத்திய பரிவர்த்தனைகள்",
+  "viewAll": "அனைத்தையும் காண்க",
+
+  "daily": "தினசரி",
+  "weekly": "வாராந்திர",
+  "monthly": "மாதாந்திர",
+
+  "electronics": "மின்சாதனங்கள்",
+  "clothing": "ஆடைகள்",
+  "groceries": "மளிகைப் பொருட்கள்",
+  "others": "மற்றவை",
+
+  "productList": "பொருள் பட்டியல்",
+  "addProduct": "பொருள் சேர்க்க",
+  "filters": "வடிப்பான்கள்",
+  "columnManager": "நெடுவரிசை மேலாண்மை",
+  "exportCsv": "CSV ஆக ஏற்றுமதி",
+  "exportExcel": "Excel ஆக ஏற்றுமதி",
+  "edit": "திருத்து",
+  "delete": "அழிக்க",
+  "confirmDeleteProduct": "இந்தப் பொருளை நீக்க விரும்புகிறீர்களா?"
+}

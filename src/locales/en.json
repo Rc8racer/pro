@@ -1,0 +1,43 @@
+{
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "stock": "Stock Management",
+  "purchase": "Purchases",
+  "invoices": "Invoices",
+  "employees": "Employee List",
+  "employeeAttendance": "Employee Attendance",
+  "roles": "Role Management",
+  "reports": "Reports",
+  "sales": "Sales",
+  "profit": "Profit",
+  "logout": "Logout",
+
+  "paymentSummary": "Payment Summary",
+  "totalSalesToday": "Total Sales Today",
+  "salesOverview": "Sales Overview",
+  "trackSales": "Track your sales performance",
+  "topCategories": "Top Categories",
+  "salesByCategory": "Sales by category",
+  "recentInvoices": "Recent Invoices",
+  "latestTransactions": "Latest transactions",
+  "viewAll": "View All",
+
+  "daily": "Daily",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+
+  "electronics": "Electronics",
+  "clothing": "Clothing",
+  "groceries": "Groceries",
+  "others": "Others",
+
+  "productList": "Product List",
+  "addProduct": "Add Product",
+  "filters": "Filters",
+  "columnManager": "Manage Columns",
+  "exportCsv": "Export as CSV",
+  "exportExcel": "Export as Excel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "confirmDeleteProduct": "Do you want to delete this product?"
+}
